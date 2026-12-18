@@ -13,8 +13,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pypdf pytest
-      - name: honest-resume tests
-        run: python -m pytest -q skills/honest-resume/tests
+      - name: Skill tests
+        run: python -m pytest -q skills
       - name: Packaged skills match their folders
         run: |
           for d in skills/*/; do

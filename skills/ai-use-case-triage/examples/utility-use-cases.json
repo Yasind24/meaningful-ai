@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Bill-shock explainer for customer service",
+    "description": "When a customer calls about a high bill, draft a plain-language explanation from their meter reads, tariff and weather, for the agent to check and send.",
+    "gates": {"needs_ai": true, "data_access": true, "error_tolerable": true},
+    "scores": {
+      "value": {"score": 4, "evidence": "high-bill calls are about a fifth of contact volume; handle time is the contact centre's top KPI"},
+      "data": {"score": 4, "evidence": "meter reads, tariffs and bills already sit in the billing warehouse with an owner"},
+      "feasibility": {"score": 4, "evidence": "grounded drafting over structured data is a well-known LLM pattern"},
+      "risk": {"score": 4, "evidence": "agent reviews every draft; no customer sees raw output"},
+      "adoption": {"score": 3, "evidence": "agents asked for it in the last listening session"}
+    }
+  },
+  {
+    "name": "Transformer failure prediction",
+    "description": "Predict which distribution transformers will fail in the next 90 days so crews replace them first.",
+    "gates": {"needs_ai": true, "data_access": true, "error_tolerable": true},
+    "scores": {
+      "value": {"score": 5, "evidence": "unplanned outages drive regulatory penalties and overtime"},
+      "data": {"score": 2, "evidence": "failure history is in free-text work orders across two legacy systems; no asset IDs on a third of them"},
+      "feasibility": {"score": 3, "evidence": "done at other utilities with loading and age data"},
+      "risk": {"score": 4, "evidence": "advisory ranking; planners still decide"},
+      "adoption": {"score": 3, "evidence": "assumed"}
+    }
+  },
+  {
+    "name": "AI chatbot for outage status",
+    "description": "A GenAI chatbot that tells customers whether their area has an outage and when power is expected back.",
+    "gates": {"needs_ai": false, "data_access": true, "error_tolerable": true},
+    "notes": "The outage management system already has area status and restore estimates. A postcode lookup page and SMS alerts deliver this without a model.",
+    "scores": {
+      "value": {"score": 3, "evidence": "storm-day call spikes"},
+      "data": {"score": 4, "evidence": "OMS feed"},
+      "feasibility": {"score": 5, "evidence": "trivial"},
+      "risk": {"score": 3, "evidence": "wrong restore times anger customers"},
+      "adoption": {"score": 4, "evidence": "customers already use the web page"}
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "as_of": "YYYY-MM-DD",
+  "source": "URL of each provider's pricing page, checked on that date",
+  "currency": "USD",
+  "models": {
+    "provider/model-id": {
+      "input_per_mtok": 0.0,
+      "output_per_mtok": 0.0
+    }
+  }
+}
