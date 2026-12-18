@@ -1,0 +1,19 @@
+{
+  "as_of": "ILLUSTRATIVE",
+  "source": "made-up prices for the example; fill in real ones from the providers' pricing pages",
+  "currency": "USD",
+  "models": {
+    "large-model": {
+      "input_per_mtok": 5.0,
+      "output_per_mtok": 25.0
+    },
+    "medium-model": {
+      "input_per_mtok": 1.0,
+      "output_per_mtok": 5.0
+    },
+    "small-model": {
+      "input_per_mtok": 0.25,
+      "output_per_mtok": 1.25
+    }
+  }
+}
